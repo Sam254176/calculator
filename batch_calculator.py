@@ -18,7 +18,7 @@ def process_calculation(operation, a_text, b_text):
         print("please use a integer/float value for the first number")
         status = "ERROR"
         result = ""
-        error_code = "INVALID NUMBER"
+        error_code = "INVALID_NUMBER"
         return(status, result, error_code)
     try:
         b_text = float(b_text.strip())
@@ -26,7 +26,7 @@ def process_calculation(operation, a_text, b_text):
         print("please use a integer/float value for the second number")
         status = "ERROR"
         result = ""
-        error_code = "INVALID NUMBER"
+        error_code = "INVALID_NUMBER"
         return(status, result, error_code)
     if operation == "add":
         status = "OK"

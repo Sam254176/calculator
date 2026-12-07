@@ -26,13 +26,13 @@ submit the final CI run as a separate PDF or screenshot.
 Plan this before fixing the chosen missing requirement or defect. An initially
 missing feature is acceptable; retain the test in the final suite.
 
-- Requirement and retained test: [R number, test file/function]
-- Expected result and actual failure: [your explanation]
-- Before/fix commits: [hashes]
-- Failing/passing local runs: [commands, outcomes and saved log paths]
-- Failing/passing CI runs: [URLs, matching commit hashes and saved files in evidence/]
-- CI diagnosis: [event, runner, job, failed step and useful log message]
-- Cause and implementation fix: [explain what changed and why]
+- Requirement and retained test: R5,R7 test_calculator.py test_batch_calculator.py
+- Expected result and actual failure: the expected result is that the test wouldve passed with the function working however the actual failure was that the function wasnt implemented yet
+- Before/fix commits: before - 2113b0d36d871cad8075fd7596275ca80f8f0632 fix - b69f19c44c43a521fde2cfe8b7838608cc34dcfc
+- Failing/passing local runs: [commands, outcomes and saved log paths] ???
+- Failing/passing CI runs: failed CI - https://github.com/Sam254176/calculator/actions/runs/47694077102 passing CI - https://github.com/Sam254176/calculator/actions/runs/47700239667[URLs, matching commit hashes and saved files in evidence/]
+- CI diagnosis: [event, runner, job, failed step and useful log message] ???
+- Cause and implementation fix: what changed for the fix to work is i implemented the function for process calculation
 
 ## 3. Repeatable checks and local hook
 
