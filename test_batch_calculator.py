@@ -11,6 +11,10 @@ def test_process_calculation_divide():
         assert process_calculation("divide","10","2") == ("OK",5,"")
 def test_process_calculation_add_negatives():
         assert process_calculation("add","10","-2") == ("OK",8,"")
+def test_process_calculation_add_white_space():
+        assert process_calculation("add", " 10 ", "2") == ("OK",12,"")
+def test_process_calculation_add_decimal():
+        assert process_calculation("add", " 10 ", "2.2") == ("OK",12.2,"")
 def test_process_calculation_invalid_operation_error():
         assert process_calculation("eee","10","-2") == ("ERROR","","UNKOWN_OPERATION")
 def test_process_calculation_invalid_number_error():
