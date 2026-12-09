@@ -3,6 +3,6 @@ WORKDIR /app
 COPY calculator.py .
 COPY batch_calculator.py .
 COPY batch_runner.py .
-COPY ~/h-drive/calculator/data mixed.csv .
-COPY ~/h-drive/calculator/data normal.csv .
+COPY mixed.csv .
+COPY normal.csv .
 CMD ["python", "batch_runner.py"]
