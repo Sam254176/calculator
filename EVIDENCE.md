@@ -16,9 +16,9 @@ submit the final CI run as a separate PDF or screenshot.
 
 ## 1. Starting point and Git review
 
-- Starting commit: [hash before coursework changes] ba9f3cd125238f58228a873a10e48477f05c7589
+- Starting commit: ba9f3cd125238f58228a873a10e48477f05c7589
 - Reused lab files, tests and examples: [identify and acknowledge] calculator.py test_calculator.py YAML_Reader.py
-- Feature branch and PR: [name, URL and saved PR file in evidence/] coursework PR pending
+- Feature branch and PR: [name, URL and saved PR file in evidence/] coursework PR url - https://github.com/Sam254176/calculator/pull/7
 - Self-review: [what you checked in the diff and the outcome] pending step 4
 
 ## 2. Test failure, diagnosis and fix
