@@ -7,6 +7,8 @@ def subtract(a, b):
 def multiply(a, b):
 	return a * b
 def divide(a, b):
+	if b == 0:
+		return None
 	return a / b
 
 def CircleArea(r):
@@ -27,6 +29,8 @@ def main():
 		elif op == "*":
 			print("Result:", multiply(a, b))
 		elif op == "/":
+			if divide(a, b) == None:
+				print("math error")
 			print("Result:", divide(a, b))
 		else:
 			print("Unknown operator:", op)
