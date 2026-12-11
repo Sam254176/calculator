@@ -68,7 +68,7 @@ jobs:
         run: |
           docker run --rm \
             -v "$PWD:/output" \
-            "$IMAGE"
+            calculator:ci
       - name: Run smoke test
         run: |
           chmod +x smoke_test.sh
