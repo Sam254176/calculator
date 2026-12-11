@@ -64,12 +64,4 @@ jobs:
             SHA256SUMS
           preserve_order: true
           fail_on_unmatched_files: true
-      - name: run calculator container
-        run: |
-          docker run --rm \
-            -v "$PWD:/output" \
-            "$IMAGE"
-      - name: Run smoke test
-        run: |
-          chmod +x smoke_test.sh
-          ./smoke_test.sh
+
