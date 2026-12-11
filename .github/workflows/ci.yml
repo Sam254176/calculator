@@ -27,5 +27,5 @@ jobs:
           docker build . -t calculator:ci
       - name: "run smoke tests"
         run: |
-          docker run -v ./:/app/output calculator:ci python batch_runner.py --input normal.csv --output /app/output/results.txt
+          docker run -v ./:/app/output calculator:ci python batch_runner.py normal.csv /app/output/results.txt
           ./smoke_test.sh
