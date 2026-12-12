@@ -56,16 +56,17 @@ commit attempt has no new commit hash; identify its base commit and changes.
 
 ## 5. Container checks in CI during development
 
-- Checked-out source commit and CI run: [hash, URL and saved file in evidence/]
+- Checked-out source commit and CI run: [hash, URL and saved file in evidence/]  commit has is 112d9d86f94ca0635fe0f1515a1eaa77259b6637
+  the ci run url - https://github.com/Sam254176/calculator/actions/runs/48900482093/job/150389937692
 - Test gate, image build and smoke-test outcomes: [steps and results] refer to the images in the evidence folder 
 - Smoke fixture and expected-output check: [paths and what is asserted] 
-- Failure handling: [why failed tests stop the build and wrong output fails CI]
+- Failure handling: [why failed tests stop the build and wrong output fails CI] failures stop the build as it exits with a value other then 0 which tells the CI tests that this step has failed don't let this commit be merged its bugged
 
 ## 6. Reproduction notes
 
-- Checkout tested during development: [commit]
-- Documented setup and commands tried: [README reference]
-- Outcome and any limitations: [your results]
+- Checkout tested during development: the commit used for reproduction testing was 7c40447f8ee7e2409ccb9c6b51c67111d2567f0f 
+- Documented setup and commands tried: all the steps mentioned in the README.md have been followed
+- Outcome and any limitations: the program worked as expected even when reproduced without any notable problems
 
 The final fresh checkout must test the declared release commit. Record its
 outcome in `SUBMISSION.txt` after the documentation is committed, CI passes
